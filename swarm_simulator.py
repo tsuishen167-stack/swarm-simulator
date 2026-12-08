@@ -5,8 +5,13 @@ AGENTS = 100
 ROUNDS = 100
 
 # Two ways to search:
-#   False = each agent searches alone. Agents can check the same cell twice.
-#   True  = the swarm shares one map. No cell is ever checked twice.
+#   False = agents do NOT share locations.
+#           Each agent searches alone and does not know which
+#           locations the others already checked, so the same
+#           location can be checked twice. Wasted work.
+#   True  = agents share locations on one common map.
+#           Every agent knows every checked location, so no
+#           location is ever checked twice.
 SHARED_MAP = True
 
 target = random.randrange(LOCATIONS)
